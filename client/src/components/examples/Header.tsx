@@ -1,0 +1,10 @@
+import { Header } from '../Header'
+import { ThemeProvider } from '../ThemeProvider'
+
+export default function HeaderExample() {
+  return (
+    <ThemeProvider>
+      <Header cartCount={3} onCartClick={() => console.log('Cart clicked')} />
+    </ThemeProvider>
+  )
+}
