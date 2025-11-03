@@ -19,31 +19,23 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Products</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/category/ebooks">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Ebooks
-                  </a>
+                <Link href="/category/ebooks" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Ebooks
                 </Link>
               </li>
               <li>
-                <Link href="/category/courses">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Courses
-                  </a>
+                <Link href="/category/courses" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Courses
                 </Link>
               </li>
               <li>
-                <Link href="/category/podcasts">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Podcasts
-                  </a>
+                <Link href="/category/podcasts" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Podcasts
                 </Link>
               </li>
               <li>
-                <Link href="/category/templates">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Templates
-                  </a>
+                <Link href="/category/templates" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Templates
                 </Link>
               </li>
             </ul>
@@ -53,24 +45,18 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/about">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    About Us
-                  </a>
+                <Link href="/about" className="text-muted-foreground hover:text-foreground transition-colors">
+                  About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Contact
-                  </a>
+                <Link href="/contact" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Contact
                 </Link>
               </li>
               <li>
-                <Link href="/creators">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    For Creators
-                  </a>
+                <Link href="/creators" className="text-muted-foreground hover:text-foreground transition-colors">
+                  For Creators
                 </Link>
               </li>
             </ul>
@@ -80,24 +66,18 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Legal</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/privacy">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Privacy Policy
-                  </a>
+                <Link href="/privacy" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Terms of Service
-                  </a>
+                <Link href="/terms" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Terms of Service
                 </Link>
               </li>
               <li>
-                <Link href="/refunds">
-                  <a className="text-muted-foreground hover:text-foreground transition-colors">
-                    Refund Policy
-                  </a>
+                <Link href="/refunds" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Refund Policy
                 </Link>
               </li>
             </ul>
